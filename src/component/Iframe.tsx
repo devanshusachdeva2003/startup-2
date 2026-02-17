@@ -1,5 +1,3 @@
-import { div, h1 } from "motion/react-client";
-import React from "react";
 
 function Ie() {
   return (

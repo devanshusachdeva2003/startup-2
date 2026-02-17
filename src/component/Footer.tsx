@@ -1,4 +1,3 @@
-import React from "react";
 import { Facebook, Twitter, Youtube, Linkedin } from "lucide-react";
 
 const Footer = () => {

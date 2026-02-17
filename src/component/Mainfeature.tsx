@@ -1,4 +1,3 @@
-import React, { useEffect, useState } from "react";
 import { Skeleton } from "@/components/ui/skeleton";
 
 import {
@@ -9,6 +8,7 @@ import {
   Monitor,
   BadgeCheck,
 } from "lucide-react";
+import { useEffect, useState } from "react";
 
 const features = [
   {

@@ -1,4 +1,3 @@
-import React from 'react'
 import Hero from "./Hero";
 import Testimonials from "./Testimonial";
 import Ie from "./Iframe";
